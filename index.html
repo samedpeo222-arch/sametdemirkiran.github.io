@@ -9,7 +9,7 @@
 <meta property="og:title" content="Samet Demirkıran — Grafik Tasarımcı ve Fotoğrafçı">
 <meta property="og:description" content="Az öğeyle çalışan, kadrajı ve boşluğu işin parçası sayan işler.">
 <meta name="theme-color" content="#fafafa">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Samet Demirkıran","jobTitle":"Grafik Tasarımcı ve Fotoğrafçı","knowsAbout":["Grafik tasarım","Marka kimliği","Fotoğrafçılık","Ürün fotoğrafı"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Samet Demirkıran","jobTitle":"Grafik Tasarımcı ve Fotoğrafçı","email":"samedpeo222@gmail.com","sameAs":["https://www.instagram.com/__sameeet__/"],"workLocation":{"@type":"Place","name":"Trakya Üniversitesi, Karaağaç Kampüsü, Edirne"},"knowsAbout":["Grafik tasarım","Marka kimliği","Fotoğrafçılık","Ürün fotoğrafı"]}</script>
 <title>Samet Demirkıran</title>
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
@@ -160,6 +160,7 @@ h1,h2,h3,p{margin:0}
 .c-img::after,.c-ov{display:none}
 .c-cap,.grid .c-cap{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin:0;min-height:3rem;padding:0 .3rem;font-family:'Zeyada',cursive;font-size:clamp(1.25rem,1.9vw,1.6rem);line-height:1;letter-spacing:-.01em;color:#333}
 .c-cap span:last-child{color:#777;font-size:.8em}
+.c-desc{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;margin:0 .3rem .55rem;font-family:var(--sans);font-weight:300;font-size:.82rem;line-height:1.4;color:#777}
 @media(prefers-reduced-motion:reduce){.works::before{animation:none}#list>li{transition:none}}
 @keyframes unc{from{clip-path:inset(100% 0 0 0)}to{clip-path:inset(0)}}
 
@@ -390,7 +391,7 @@ body{overflow-x:clip}
 }
 @media (max-height:520px){
   .minner nav{gap:0}
-  .minner nav button{font-size:clamp(2rem,15vh,4rem)}
+  .minner nav button{font-size:clamp(1.8rem,12vh,3.6rem)}
   .minner .bot a{padding:.4rem 0}
 }
 @media (pointer:coarse){
@@ -402,11 +403,11 @@ body{overflow-x:clip}
 }
 
 
-@media (max-width:900px){
+@media (max-width:1040px){
   .bar-c{display:none}
 }
-@media (min-width:901px){
-  .vw-m{display:none}
+@media (min-width:1041px){
+  #open-menu{display:none}
 }
 @media (max-width:820px){
   #list.list{grid-template-columns:minmax(0,1fr);gap:3rem}
@@ -446,6 +447,111 @@ body{overflow-x:clip}
   #trail,.rip{display:none}
   *,*::before,*::after{animation:none!important;transition-duration:.01ms!important}
 }
+
+/* ---------- yazılar ---------- */
+.journal{padding-block:clamp(4rem,9vw,8rem);border-top:1px solid var(--line)}
+.j-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:1rem 2rem;margin-bottom:clamp(2rem,4vw,3.5rem)}
+.j-head h2{font-family:var(--serif);font-weight:400;font-size:clamp(3.4rem,12vw,11rem);line-height:.88;letter-spacing:-.035em}
+.j-list{border-top:1px solid var(--line)}
+.p-row{display:grid;grid-template-columns:2.5rem minmax(0,1.3fr) minmax(0,1fr) minmax(0,15rem);gap:1rem clamp(1rem,3vw,2.5rem);align-items:center;width:100%;padding:clamp(1.2rem,2.4vw,2rem) 0;border-bottom:1px solid var(--line);position:relative}
+.p-row .pr-t{display:block;font-family:var(--serif);font-size:clamp(1.8rem,3.8vw,3.2rem);line-height:1.02;letter-spacing:-.025em;transition:transform .5s var(--ease)}
+.p-row .pr-m{display:block;margin-top:.7rem}
+.p-row .pr-x{font-weight:300;color:var(--muted);max-width:26rem}
+.p-row .pr-i{aspect-ratio:4/3;overflow:hidden;background:var(--panel)}
+.p-row .pr-i img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .9s var(--ease)}
+.p-row:hover .pr-i img,.p-row:focus-visible .pr-i img{transform:scale(1.06)}
+.p-row:hover .pr-t,.p-row:focus-visible .pr-t{transform:translateX(.6rem)}
+@media(max-width:820px){
+  .p-row{grid-template-columns:minmax(0,1fr);gap:.9rem}
+  .p-row .pr-n{display:none}
+  .p-row .pr-i{order:-1;aspect-ratio:16/10}
+}
+.post{position:fixed;inset:0;z-index:60;background:var(--bg);color:var(--fg);overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;visibility:hidden;opacity:0;transition:opacity .35s ease,visibility 0s .35s;container-type:inline-size}
+.post.open{visibility:visible;opacity:1;transition:opacity .35s ease}
+.po-bar{position:sticky;top:0;z-index:3;display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:calc(.4rem + env(safe-area-inset-top,0px)) var(--gutter) .4rem;background:color-mix(in srgb,var(--bg) 90%,transparent);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.po-bar button{min-height:44px;font-size:.9rem;font-weight:500;padding-inline:.15rem}
+.po-prog{position:absolute;left:0;right:0;bottom:-1px;height:2px;background:var(--fg);transform:scaleX(0);transform-origin:left;pointer-events:none}
+.po-head{max-width:72rem;margin-inline:auto;padding:clamp(3rem,8vw,7rem) var(--gutter) clamp(2rem,4vw,3rem)}
+.po-head h1{font-family:var(--serif);font-weight:400;font-size:clamp(2.8rem,9.5vw,8.5rem);line-height:.92;letter-spacing:-.035em;text-wrap:balance;margin:1.1rem 0 1.6rem}
+.po-lead{font-size:clamp(1.1rem,1.8vw,1.4rem);font-weight:300;line-height:1.5;max-width:38rem;color:var(--muted)}
+.po-cover{margin:0 auto clamp(2.5rem,5vw,4.5rem);max-width:72rem;padding-inline:var(--gutter)}
+.po-cover img{width:100%;height:auto;display:block;background:var(--panel)}
+.po-body{max-width:72rem;margin-inline:auto;padding:0 var(--gutter)}
+.po-body>p,.po-body>h2{max-width:40rem}
+.po-body p{font-size:clamp(1.05rem,1.4vw,1.2rem);line-height:1.7;font-weight:300;margin:0 0 1.5em}
+.po-body h2{font-family:var(--serif);font-weight:400;font-size:clamp(1.7rem,3.4vw,2.4rem);line-height:1.1;letter-spacing:-.02em;margin:2.6em 0 .8em}
+.po-body figure{margin:2.6rem 0 2.8rem}
+.po-body figure img{width:100%;height:auto;display:block;background:var(--panel)}
+.po-body figcaption{margin-top:.7rem}
+.po-body blockquote{max-width:46rem;margin:3rem 0;padding:1.8rem 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);font-family:var(--serif);font-size:clamp(1.6rem,3.6vw,2.6rem);line-height:1.12;letter-spacing:-.02em;text-wrap:balance}
+.po-foot{max-width:72rem;margin:clamp(3rem,6vw,5rem) auto 0;padding:2rem var(--gutter) calc(3rem + env(safe-area-inset-bottom,0px));border-top:1px solid var(--line);display:grid;gap:1.6rem}
+.po-by{display:flex;align-items:center;gap:1rem}
+.po-by img{width:3.4rem;height:3.4rem;border-radius:50%;object-fit:cover;object-position:50% 30%;display:block}
+.po-by b{display:block;font-weight:500}
+.po-act{display:flex;flex-wrap:wrap;gap:.4rem 1.8rem}
+.po-act button{min-height:44px;font-weight:500}
+.po-act button:hover{opacity:.6}
+@media(prefers-reduced-motion:reduce){.post,.post.open{transition:none}.p-row .pr-t,.p-row .pr-i img{transition:none}}
+
+
+/* ---------- şartname: üst bilgi, arşiv, iletişim, alt bilgi ---------- */
+.brand{display:inline-flex;align-items:center;gap:.6rem}
+.brand .logo{width:28px;height:28px;border-radius:6px;display:block}
+.bar-c{gap:1.5rem;align-items:center}
+.bar-c a{position:relative;padding:.6rem .1rem;opacity:.62;white-space:nowrap}
+.bar-c a:hover{opacity:1}
+.bar-c a[aria-current="true"]{opacity:1;box-shadow:inset 0 -1px 0 currentColor}
+.f-desc{padding:0 0 1.4rem;min-height:2.4em}
+.archive{padding-block:clamp(4rem,9vw,8rem);border-top:1px solid var(--line)}
+.ar-filters{display:grid;gap:.9rem;margin-bottom:1.2rem}
+.ar-row{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem 1rem}
+.ar-row>.mono{min-width:4.6rem}
+.ar-row .seg{flex-wrap:wrap}
+.seg .n{opacity:.55;margin-left:.3rem}
+.ar-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,17rem),1fr));gap:clamp(2rem,4vw,3.5rem) clamp(1rem,2.4vw,2rem);margin-top:1.6rem}
+.a-card{display:grid;align-content:start;gap:.55rem;width:100%;padding-top:.9rem;border-top:1px solid var(--line)}
+.a-img{display:block;aspect-ratio:4/3;overflow:hidden;background:var(--panel)}
+.a-img img{width:100%;height:100%;object-fit:cover;object-position:50% 30%;display:block;transition:transform .9s var(--ease)}
+.a-card:hover .a-img img,.a-card:focus-visible .a-img img{transform:scale(1.05)}
+.a-meta{display:flex;flex-wrap:wrap;gap:.2rem .7rem;margin-top:.35rem;font-family:var(--mono);font-size:.72rem;letter-spacing:.04em;color:var(--muted)}
+.a-meta span+span::before{content:"·";margin-right:.7rem}
+.a-t{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;font-family:var(--serif);font-size:clamp(1.3rem,1.9vw,1.6rem);line-height:1.12;letter-spacing:-.02em;transition:transform .5s var(--ease)}
+.a-card:hover .a-t,.a-card:focus-visible .a-t{transform:translateX(.35rem)}
+.a-x{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden;font-weight:300;color:var(--muted);font-size:.92rem;line-height:1.5}
+.ar-note{margin-top:2rem}
+.contact{--err:#ff9b94}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .contact{--err:#b3261e}}
+:root[data-theme="dark"] .contact{--err:#b3261e}
+.map{position:relative;margin-top:2rem;border:1px solid color-mix(in srgb,currentColor 25%,transparent);border-radius:.4rem;overflow:hidden;aspect-ratio:16/9;max-height:22rem;background:color-mix(in srgb,currentColor 8%,transparent)}
+.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0;filter:grayscale(1) contrast(1.05)}
+.map-fb{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:1rem;font-size:.9rem;opacity:.7}
+.map-link{display:inline-block;margin-top:.9rem;font-size:.95rem;text-decoration:none;border-bottom:1px solid currentColor;padding:.5rem 0 .1rem;justify-self:start}
+.req-note{opacity:.7}
+.fld::after{display:none}
+.fld label{display:flex;gap:.3rem}
+.fld label i{font-style:normal}
+.fld input,.fld textarea{border:1px solid color-mix(in srgb,currentColor 38%,transparent);border-radius:.4rem;padding:.8rem 1rem;min-height:3rem;transition:border-color .25s,box-shadow .25s}
+.fld textarea{min-height:9rem}
+.fld input:focus,.fld textarea:focus{outline:none;border-color:currentColor;box-shadow:0 0 0 3px color-mix(in srgb,currentColor 24%,transparent)}
+.fld.bad input,.fld.bad textarea{border-color:var(--err)}
+.err{font-size:.84rem;color:var(--err)}
+.err:empty{display:none}
+#fmsg.ok::before{content:"✓ "}
+#fmsg.bad{color:var(--err);opacity:1}
+#fmsg.bad::before{content:"! "}
+.foot-x{margin-top:clamp(3rem,6vw,5rem);padding-top:2rem;border-top:1px solid color-mix(in srgb,currentColor 25%,transparent)}
+.foot-x .foot{margin-top:2.4rem}
+.fx-grid{display:grid;grid-template-columns:1.4fr 1fr 1.2fr 1fr;gap:2rem clamp(1.5rem,4vw,4rem)}
+.fx-c{display:grid;gap:.4rem;align-content:start;font-size:.92rem;min-width:0}
+.fx-c .mono{margin-bottom:.4rem}
+.fx-c p{font-weight:300;opacity:.8;max-width:26rem}
+.fx-c a,.fx-c button{justify-self:start;text-align:left;text-decoration:none;padding:.3rem 0;opacity:.9;overflow-wrap:anywhere}
+.fx-c a:hover,.fx-c button:hover{opacity:.55}
+.fx-n{font-family:var(--serif);font-size:1.5rem;letter-spacing:-.02em;margin-bottom:.4rem}
+@media(max-width:900px){.fx-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.fx-grid{grid-template-columns:minmax(0,1fr)}}
+@media (pointer:coarse){.fx-c a,.fx-c button,.map-link,.a-card{min-height:44px}.fx-c a,.fx-c button{display:inline-flex;align-items:center}}
+@media(prefers-reduced-motion:reduce){.a-img img,.a-t{transition:none}}
 </style>
 
 <div class="pre" id="pre" aria-hidden="true">
@@ -458,11 +564,15 @@ body{overflow-x:clip}
 <div class="wipe" id="wipe" aria-hidden="true"><i style="--k:0"></i><i style="--k:1"></i><i style="--k:2"></i><i style="--k:3"></i><i style="--k:4"></i><i style="--k:5"></i><i style="--k:6"></i><i style="--k:7"></i><i style="--k:8"></i><i style="--k:9"></i><i style="--k:10"></i><i style="--k:11"></i></div>
 
 <header class="bar" id="bar">
-  <a href="#top" data-go="top">Samet Demirkıran</a>
-  <div class="bar-c" role="group" aria-label="Görünüm">
-    <button type="button" data-vw="list" aria-pressed="true">Liste</button>
-    <button type="button" data-vw="grid" aria-pressed="false">Grid</button>
-  </div>
+  <a class="brand" href="#top" data-go="top" aria-label="Samet Demirkıran, ana sayfa"><img class="logo" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAGN0lEQVR42u2aT0gUbxjHv/POjFturVkglAUaSB3CpMjq1KUi+nOI7CB5yEPHgqhDEV2iCKPokEQdhEg6BCbsitlhiSDLvFTYxf7ozYrAWk2Ldnbm2+H3e19m3F1dc2dda154cWfcefd9Ps+f953neTWSxD/cBP7xFgAIAAQAAgABgABAAKBwzbZt2LYN9/6LZNq9QjWtUDtBx3H+Iy6EBwZJGIbhuafr+t9jASSRSqUghIAQAo8ePUIsFgMA6LoOwzDw48cPdHd3Y3R0FLquw3EcBQwFmKBvLZVKqc8DAwM8ePAgARAA6+vreefOHV6+fJk1NTUEwKqqKra1talnLMui4zh+TpHwW/Bv377x4sWLDIfDBEAhBIUQCoTsuq6rz4cPH+b79+8zjlfUAGzbpm3bJEnHcdjW1sbq6uqMQuq6TsMwaBiGAiKEUN+JRCI8d+4cx8fH08YuOgCO49CyLHXd2dnJ7du3K2ENw6CmaepaCEHDMDxCu//vBrV+/Xp2dHT45haYq+Bu8xweHuaRI0c8gkjtaprmuc7U3dagaZqCBIANDQ0cHh7Ou1sgH37+5csXnjlzhuXl5Wl+7jZr2auqqnj69Gm+evWKXV1dPHDgAE3TzAjOPVZ5eTmvXr3KX79+KbeYqzXgT/xcCp9MJtna2srVq1d7Ji+17Ra8tLSUhw4dYmdnp/Jrd3vz5g3Pnj3LtWvXqmfkOPKvvL9x40Y+ePAgL26BPzX3x48fc9u2bR7znSo0AFZXV/PkyZN8+/atZzzLshRMd3CbmJjgjRs3WFtbm7ZKyMAp7zU3N/Pz589zcgvkqnXZBgcHPX4uI7k7iIXDYe7fv5/379/n9+/f06wnk7Zs2/YE0lQqxXg8zsbGRrWESpcwTVOBXrVqFa9du8ZkMvlHboFchR8ZGeHx48e5ZMkSpZGSkhKPlmpra9nS0uIJVlKYXJewqZZGkkNDQ7xy5Qo3bNjgcY9QKKSut2zZwng8nl8LkJOOx+OsqKjwaF1+DoVCbGxs5JMnTzwanE7bswHhhpFMJhmNRrljxw4PeLcimpubOT4+nrMlYLoo7zgOe3t7VYR2R+q6ujpeuHCBg4ODGX073xssN1ySfP78OY8dO8bly5eruUnFnDp1Ss1lTgBI8ujRo0rTAFhRUcGenh6PZuaq7dlahft3Pn78yKamJmUJQghWVlZycnJSPTNrAPKhr1+/csWKFWotDofDfPHihUcrfmxPZ2sVjuNw3759HkVFo9G0HWrOAORDd+/e9SxxDx8+VL5YLE1axOTkpFqWhRBsaGjwWHI2S8B0wW/Xrl1qF9be3p6zX82HNcgd6bp16wiAZWVl/PTp04xugGyDffjwgaWlpQTA69evF53ms8WsoaEhVlZWEgBv3749oxsgm/m3tLQQAM+fP1+0ms8G4eXLl1y8eDG3bt2atpGbEYA0l5UrV7KpqalgmZl8Namonp4eAuDAwMC0EJCJYCwW4+7duzMuOwsJQmtrK0+cODHtewIyZXTa29s5Ojo6o/ksBHfo6uri2NhY1u+lpcXd6WuS0DRtwRY95PynS7VnrQssdOFzlUMLjsgEtcEAQAAgADCPEfqfBeA4DjRNK1wVuJgAOI4DIQQmJiYghJhXCAUHIM8K9Pf3o66uDtFoFEIIWJY1b35Y8JeUvr4+VUYLhUKMxWIq3yAzwZl60VaHp76EWJaV1mU9r6+vj8uWLfNUjU3TVBAK3Qq6Fe7v78eePXuQSCSg6zps21YxwDRN3Lp1CzU1NSpGKD8VAslkEpFIBJs3b87re0peAMghxsbGcOnSJfz8+ROmacK2bU/gu3fvHhKJRFrg0zRtxiXRNE10d3dj586dIOkBVBQxQOYSOjo6stb/ZUkr231ZFhdCqPMBmqaxrKyMz5498yU/AT+ys69fv+aaNWsIgIsWLcpYQJ2py2x0JBJhb2+vb3lJ+BXp3717p05/lZSUKAi5dFmCW7p0KZ8+feprUtbXU2IjIyPctGlTzlp390II7+sqINNQiUQCN2/eVBudmX5OBsi9e/eivr4eqVTKc5J0QR2VnetyNXU59KMZfg4ulzf3cpjzHv3/o7X4Ww5LB/mAAEAAIAAQAAgABAACAMXWfgNzRd8cqrkf7gAAAABJRU5ErkJggg==" alt="" width="28" height="28"><span>Samet Demirkıran</span></a>
+  <nav class="bar-c" aria-label="Ana menü">
+    <a href="#top" data-go="top" data-sec="top">Ana sayfa</a>
+    <a href="#about" data-go="about" data-sec="about">Hakkında</a>
+    <a href="#works" data-go="works" data-sec="works">Portfolyo</a>
+    <a href="#journal" data-go="journal" data-sec="journal">Yazılar</a>
+    <a href="#archive" data-go="archive" data-sec="archive">Arşiv</a>
+    <a href="#contact" data-go="contact" data-sec="contact">İletişim</a>
+  </nav>
   <div class="bar-r">
     <button type="button" id="theme">Koyu</button>
     <button type="button" id="open-menu" aria-haspopup="dialog">Menü</button>
@@ -493,7 +603,7 @@ body{overflow-x:clip}
     <div class="sec-head">
       <h2 id="works-h" class="rv" data-split>Seçili işler</h2>
       <div class="ctrls">
-        <div class="seg vw-m" role="group" aria-label="Görünüm">
+        <div class="seg" role="group" aria-label="Görünüm">
           <button type="button" data-view="list" aria-pressed="true">Liste</button>
           <button type="button" data-view="grid" aria-pressed="false">Grid</button>
         </div>
@@ -504,6 +614,7 @@ body{overflow-x:clip}
         </div>
       </div>
     </div>
+    <p class="mono f-desc" id="f-desc" role="status">Tüm seçili işler: grafik tasarım ve fotoğraf çalışmaları.</p>
     <ul id="list" class="list"></ul>
   </section>
 
@@ -543,6 +654,29 @@ body{overflow-x:clip}
     </div>
   </section>
 
+
+  <section class="journal wrap" id="journal" aria-labelledby="journal-h">
+    <div class="j-head">
+      <h2 id="journal-h" class="rv" data-split>Yazılar</h2>
+      <p class="mono">Fotoğraf ve tasarım üzerine notlar</p>
+    </div>
+    <ul id="posts" class="j-list"></ul>
+  </section>
+
+  <section class="archive wrap" id="archive" aria-labelledby="archive-h">
+    <div class="j-head">
+      <h2 id="archive-h" class="rv" data-split>Arşiv</h2>
+      <p class="mono">Tüm işler ve yazılar: kategoriye ve etikete göre tara</p>
+    </div>
+    <div class="ar-filters">
+      <div class="ar-row"><span class="mono">Kategori</span><div class="seg" id="ar-cats" role="group" aria-label="Kategori"></div></div>
+      <div class="ar-row"><span class="mono">Etiket</span><div class="seg" id="ar-tags" role="group" aria-label="Etiket"></div></div>
+    </div>
+    <p class="mono" id="ar-count" role="status"></p>
+    <ul id="ar-list" class="ar-list"></ul>
+    <p class="mono ar-note">Görüntülenme sayısı yalnızca bu tarayıcıdaki açılışları gösterir.</p>
+  </section>
+
   <section class="contact wrap" id="contact" aria-labelledby="contact-h">
     <canvas id="fx" aria-hidden="true"></canvas>
     <div class="c-grid">
@@ -551,33 +685,53 @@ body{overflow-x:clip}
         <h2 id="contact-h" class="rv" data-split>Birlikte çalışalım.</h2>
         <div class="c-boxes">
           <div class="c-box">
-            <dl><dt class="mono">Telefon</dt><dd>+90 5XX XXX XX XX</dd></dl>
-            <dl><dt class="mono">Adres</dt><dd>Şehir, Türkiye</dd></dl>
+            <dl><dt class="mono">E-posta</dt><dd class="mail-row"><a class="mail" id="mail" href="mailto:samedpeo222@gmail.com">samedpeo222@gmail.com</a><button type="button" class="copy" id="copy">Kopyala</button></dd></dl>
+            <dl><dt class="mono">Sosyal medya</dt><dd><a class="mail" href="https://www.instagram.com/__sameeet__/" target="_blank" rel="noopener">Instagram · @__sameeet__</a></dd></dl>
           </div>
           <div class="c-box">
-            <dl><dt class="mono">E-posta</dt><dd class="mail-row"><span class="mail" id="mail">merhaba@ornek.com</span><button type="button" class="copy" id="copy">Kopyala</button></dd></dl>
-            <dl><dt class="mono">Çalışma saatleri</dt><dd>Pzt – Cum, 09:00 – 18:00</dd></dl>
+            <dl><dt class="mono">Stüdyo / konum</dt><dd>Trakya Üniversitesi, Karaağaç Kampüsü<br>Edirne, Türkiye</dd></dl>
             <dl><dt class="mono">Yerel saat</dt><dd id="ltime">--:--</dd></dl>
           </div>
         </div>
+        <div class="map">
+          <div class="map-fb">Harita yüklenemezse aşağıdaki bağlantıyı kullan.</div>
+          <iframe title="Harita: Trakya Üniversitesi Karaağaç Kampüsü, Edirne" src="https://maps.google.com/maps?q=Trakya+%C3%9Cniversitesi+Kara%C4%9Fa%C3%A7+Kamp%C3%BCs%C3%BC+Edirne&amp;hl=tr&amp;z=15&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+        <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Trakya+%C3%9Cniversitesi+Kara%C4%9Fa%C3%A7+Kamp%C3%BCs%C3%BC+Edirne" target="_blank" rel="noopener">Haritada aç ↗</a>
       </div>
       <div class="c-form">
         <h3 class="f-title">Bir proje konuşmak ya da işlerimi daha yakından görmek için çekinmeden yaz.</h3>
         <form id="form" novalidate>
-          <div class="fld"><label for="f-name">Ad</label><input id="f-name" name="name" type="text" autocomplete="name" placeholder="Adın Soyadın" required></div>
-          <div class="fld"><label for="f-mail">E-posta</label><input id="f-mail" name="email" type="email" autocomplete="email" placeholder="ornek@eposta.com" required></div>
-          <div class="fld"><label for="f-co">Çalıştığın yer</label><input id="f-co" name="company" type="text" autocomplete="organization" placeholder="Şirket adı"></div>
-          <div class="fld"><label for="f-msg">Proje hakkında</label><textarea id="f-msg" name="msg" rows="4" placeholder="Projen ne hakkında?"></textarea></div>
+          <p class="mono req-note">* zorunlu alan</p>
+          <div class="fld"><label for="f-name">Ad soyad <i aria-hidden="true">*</i></label><input id="f-name" name="name" type="text" autocomplete="name" placeholder="Adın Soyadın" required aria-required="true" aria-describedby="e-name"><span class="err" id="e-name"></span></div>
+          <div class="fld"><label for="f-mail">E-posta <i aria-hidden="true">*</i></label><input id="f-mail" name="email" type="email" autocomplete="email" placeholder="ornek@eposta.com" required aria-required="true" aria-describedby="e-mail"><span class="err" id="e-mail"></span></div>
+          <div class="fld"><label for="f-sub">Konu <i aria-hidden="true">*</i></label><input id="f-sub" name="subject" type="text" placeholder="Ne hakkında yazıyorsun?" required aria-required="true" aria-describedby="e-sub"><span class="err" id="e-sub"></span></div>
+          <div class="fld"><label for="f-msg">Mesaj <i aria-hidden="true">*</i></label><textarea id="f-msg" name="msg" rows="6" placeholder="Projenden veya isteğinden kısaca bahset." required aria-required="true" aria-describedby="e-msg"></textarea><span class="err" id="e-msg"></span></div>
           <button type="submit" class="send">Gönder</button>
-          <p id="fmsg" role="status"></p>
+          <p id="fmsg" role="status" aria-live="polite"></p>
         </form>
-        <div class="soc"><a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a><a href="https://www.behance.net/" target="_blank" rel="noopener">Behance</a><a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a></div>
+        <div class="soc"><a href="https://www.instagram.com/__sameeet__/" target="_blank" rel="noopener">Instagram</a><a href="mailto:samedpeo222@gmail.com">E-posta</a></div>
       </div>
     </div>
-    <div class="foot">
-      <span class="mono">© 2026 Samet Demirkıran</span>
-      <button type="button" class="mono" data-go="top" style="color:inherit">Yukarı çık ↑</button>
-    </div>
+    <footer class="foot-x">
+      <div class="fx-grid">
+        <div class="fx-c"><span class="fx-n">Samet Demirkıran</span><p>Grafik tasarımcı ve fotoğrafçı. Az öğeyle çalışan, kadrajı ve boşluğu işin parçası sayan görseller üretiyorum.</p></div>
+        <nav class="fx-c" aria-label="Alt bilgi gezinme"><span class="mono">Hızlı gezinme</span>
+          <button type="button" data-go="top">Ana sayfa</button>
+          <button type="button" data-go="about">Hakkında</button>
+          <button type="button" data-go="works">Portfolyo</button>
+          <button type="button" data-go="journal">Yazılar</button>
+          <button type="button" data-go="archive">Arşiv</button>
+          <button type="button" data-go="contact">İletişim</button>
+        </nav>
+        <div class="fx-c"><span class="mono">İletişim</span><a href="mailto:samedpeo222@gmail.com">samedpeo222@gmail.com</a><span>Trakya Üniversitesi, Karaağaç Kampüsü<br>Edirne, Türkiye</span></div>
+        <div class="fx-c"><span class="mono">Sosyal medya</span><a href="https://www.instagram.com/__sameeet__/" target="_blank" rel="noopener">Instagram · @__sameeet__</a></div>
+      </div>
+      <div class="foot">
+        <span class="mono">© 2026 Samet Demirkıran. Tüm hakları saklıdır.</span>
+        <button type="button" class="mono" data-go="top" style="color:inherit">Yukarı çık ↑</button>
+      </div>
+    </footer>
   </section>
 </main>
 
@@ -587,13 +741,27 @@ body{overflow-x:clip}
     <div class="top"><span class="mono" style="color:inherit;opacity:.65">Samet Demirkıran</span><button type="button" id="close-menu">Kapat</button></div>
     <nav aria-label="Ana menü">
       <button type="button" data-go="top">Ana sayfa</button>
-      <button type="button" data-go="works">İşler</button>
-      <button type="button" data-go="about">Hakkımda</button>
+      <button type="button" data-go="about">Hakkında</button>
+      <button type="button" data-go="works">Portfolyo</button>
+      <button type="button" data-go="journal">Yazılar</button>
+      <button type="button" data-go="archive">Arşiv</button>
       <button type="button" data-go="contact">İletişim</button>
     </nav>
-    <div class="bot"><a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a><a href="https://www.behance.net/" target="_blank" rel="noopener">Behance</a><a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a></div>
+    <div class="bot"><a href="https://www.instagram.com/__sameeet__/" target="_blank" rel="noopener">Instagram</a><a href="mailto:samedpeo222@gmail.com">E-posta</a></div>
   </div>
 </div>
+
+
+<article class="post" id="post" role="dialog" aria-modal="true" aria-labelledby="po-title">
+  <div class="po-bar"><button type="button" id="po-close">← Yazılara dön</button><span class="mono" id="po-count"></span><span class="po-prog" id="po-prog" aria-hidden="true"></span></div>
+  <header class="po-head"><p class="mono" id="po-meta"></p><h1 id="po-title"></h1><p class="po-lead" id="po-lead"></p></header>
+  <figure class="po-cover" id="po-cover"></figure>
+  <div class="po-body" id="po-body"></div>
+  <footer class="po-foot">
+    <div class="po-by"><img src="img/p51.webp" alt="" width="96" height="96" loading="lazy" decoding="async"><div><b>Samet Demirkıran</b><span class="mono">Grafik tasarımcı ve fotoğrafçı</span></div></div>
+    <div class="po-act"><button type="button" id="po-back">← Yazılara dön</button><button type="button" id="po-works">Seçili işler</button><button type="button" id="po-copy">Bağlantıyı kopyala</button></div>
+  </footer>
+</article>
 
 <section class="detail" id="detail" role="dialog" aria-modal="true" aria-labelledby="d-title">
   <div class="d-stage">
@@ -678,17 +846,17 @@ body{overflow-x:clip}
   const IMG = {"1":["p01.webp",1800,1200],"2":["p02.webp",1800,1013],"3":["p03.webp",1800,1013],"4":["p04.webp",1738,978],"5":["p05.webp",1654,930],"6":["p06.webp",1152,1206],"7":["p07.webp",1800,1062],"8":["p08.webp",1200,1800],"9":["p09.webp",1202,803],"10":["p10.webp",1600,900],"11":["p11.webp",1200,1800],"12":["p12.webp",1800,1350],"13":["p13.webp",1800,1012],"14":["p14.webp",1800,1350],"15":["p15.webp",1012,1800],"16":["p16.webp",1616,1293],"17":["p17.webp",1350,1800],"18":["p18.webp",1800,1013],"19":["p19.webp",1800,841],"20":["p20.webp",1200,1800],"21":["p21.webp",1350,1800],"22":["p22.webp",1585,892],"23":["p23.webp",1800,1013],"24":["p24.webp",1800,1013],"25":["p25.webp",1800,1013],"26":["p26.webp",1000,1500],"27":["p27.webp",1000,1426],"28":["p28.webp",600,900],"29":["p29.webp",1200,1773],"30":["p30.webp",582,862],"31":["p31.webp",1074,1572],"32":["p32.webp",1074,1600],"33":["p33.webp",1200,1697],"34":["p34.webp",1200,1800],"35":["p35.webp",556,832],"36":["p36.webp",736,906],"37":["p37.webp",452,672],"38":["p38.webp",708,1024],"39":["p39.webp",1050,1500],"40":["p40.webp",300,430],"41":["p41.webp",707,1000],"42":["p42.webp",1068,1600],"43":["p43.webp",1350,1800],"44":["p44.webp",1012,1800],"45":["p45.webp",1012,1800],"46":["p46.webp",1012,1800],"47":["p47.webp",1012,1800],"48":["p48.webp",1012,1800],"49":["p49.webp",1012,1800],"50":["p50.webp",1012,1800],"52":["p52.webp",1800,1013],"53":["p53.webp",1800,1013],"54":["p54.webp",1800,1013],"55":["p55.webp",1800,1012],"56":["p56.webp",1800,1012],"57":["p57.webp",1800,1013],"58":["p58.webp",1800,1013]};
   const pic = n => { const v = IMG[n]; return ['img/' + v[0], v[1], v[2]]; };
   const works = [
-    { id: "konser", t: "Konser", c: "Konser fotoğrafı", g: "Fotoğraf", y: 2026, r: "Fotoğraf, afiş, tipografi", d: "Oğuzhan Koç konserinde çektiğim fotoğraflar: sahnedeki anlar, orkestra ve sahneyi izleyen kalabalık. Seri, konser için tasarladığım afişle tamamlanıyor.", p: [54,53,55,58,52,57,56] },
-    { id: "kent-notlari", t: "Kent Notları", c: "Fotoğraf", g: "Fotoğraf", y: 2025, r: "Fotoğraf, sokak", d: "Sokakta, gündelik anların içinden geçen siyah beyaz bir belgesel seri. Vitrin önünde bekleyen bir aile, durakta bavullar, pazar kalabalığı: kadraj, kalabalığın ortasındaki küçük hikâyelere odaklanıyor.", p: [12,13,17,21,23] },
-    { id: "sinema-dunya", t: "Sinema Afişleri: Dünya", c: "Afiş tasarımı", g: "Grafik", y: 2025, r: "Fotoğraf, kompozit, tipografi", d: "Dünya sinemasının akılda kalan filmlerine yeniden bakış. Her afiş, kendi çektiğim portrelerle ve filmin görsel diline sadık kalarak baştan kuruldu; kompozisyon, renk ve tipografi tek bir bütün olarak ele alındı.", p: [26,27,28,29,30,31,32,33,34,35,36] },
-    { id: "yuzler", t: "Yüzler", c: "Fotoğraf", g: "Fotoğraf", y: 2025, r: "Fotoğraf, portre", d: "Çarşıda, kahvede, direksiyon başında; yılların izini taşıyan yüzlerin portreleri. Doğal ışık ve yakın kadrajla, her yüzün hikâyesini sade bir dille anlatmayı hedefledim.", p: [11,20,14,24] },
-    { id: "sessiz-durus", t: "Sessiz Duruş", c: "Fotoğraf", g: "Fotoğraf", y: 2025, r: "Fotoğraf", d: "Bir bankta, bir köprüde, bir ağacın altında. Kalabalığın dışında kalan sessiz anların ve boşluğun fotoğrafları.", p: [18,22,5,8,42] },
-    { id: "sinema-turk", t: "Sinema Afişleri: Türk Sineması", c: "Afiş tasarımı", g: "Grafik", y: 2025, r: "Fotoğraf, kompozit, tipografi", d: "Yeşilçam ve yakın dönem Türk sinemasının afişlerini, arkadaşlarımla çektiğim karelerle yeniden kurdum. Dönemin tipografisi ve renk paleti, bugünün portreleriyle buluşuyor.", p: [37,38,39,40,41] },
-    { id: "afis-serisi", t: "Afiş Serisi", c: "Afiş tasarımı", g: "Grafik", y: 2026, r: "Afiş, kompozit, tipografi", d: "Korku, dram ve spor temalı bağımsız afiş çalışmaları: Odyssey, Incendies, Martyrs, Obsession, Nosferatu, The Sadness ve bir dünya kupası finali. Her biri tek bir güçlü görsel fikir etrafında kuruldu.", p: [48,45,46,47,49,50,44] },
-    { id: "isikla-yazi", t: "Işıkla Yazı", c: "Işıkla boyama", g: "Grafik", y: 2024, r: "Işıkla boyama, tipografi", d: "Uzun pozlamada ışıkla çizilen harfler ve çizgiler. Duvar yazısı ile gece sokağı bir araya geliyor; tipografi kâğıttan çıkıp mekâna taşınıyor.", p: [1,9] },
-    { id: "portre", t: "Portre", c: "Fotoğraf", g: "Fotoğraf", y: 2024, r: "Fotoğraf, portre", d: "Doğal ışıkta çekilmiş iki portre. Sade bir arka plan, yumuşak ışık ve modelin doğal duruşu.", p: [3,6] },
-    { id: "yol-ve-pazar", t: "Yol ve Pazar", c: "Fotoğraf", g: "Fotoğraf", y: 2024, r: "Fotoğraf, renk", d: "Yolda ve çarşıda, renk ağırlıklı kareler. Gündelik sahnelerin içindeki canlı tonlar ve hareket.", p: [2,16,7] },
-    { id: "ayrintilar", t: "Ayrıntılar", c: "Fotoğraf", g: "Fotoğraf", y: 2023, r: "Fotoğraf, detay", d: "Küçük şeylerin fotoğrafları: bir kedi, bir izmarit, bir sütun, bir yansıma. Gözden kaçan ayrıntıları kadraja taşıyan bir seri.", p: [4,10,15,19,25,43] }
+    { id: "konser", t: "Konser", c: "Konser fotoğrafı", g: "Fotoğraf", y: 2026, r: "Fotoğraf, afiş, tipografi", s: "Oğuzhan Koç konserinden sahne kareleri ve kalabalık. Seriyi kendi tasarladığım afişle tamamladım.", d: "Oğuzhan Koç konserinde çektiğim fotoğraflar: sahnedeki anlar, orkestra ve sahneyi izleyen kalabalık. Seri, konser için tasarladığım afişle tamamlanıyor.", p: [54,53,55,58,52,57,56] },
+    { id: "kent-notlari", t: "Kent Notları", c: "Fotoğraf", g: "Fotoğraf", y: 2025, r: "Fotoğraf, sokak", s: "Gündelik sokak anlarından siyah beyaz bir belgesel seri. Kalabalığın içindeki küçük hikâyeler.", d: "Sokakta, gündelik anların içinden geçen siyah beyaz bir belgesel seri. Vitrin önünde bekleyen bir aile, durakta bavullar, pazar kalabalığı: kadraj, kalabalığın ortasındaki küçük hikâyelere odaklanıyor.", p: [12,13,17,21,23] },
+    { id: "sinema-dunya", t: "Sinema Afişleri: Dünya", c: "Afiş tasarımı", g: "Grafik", y: 2025, r: "Fotoğraf, kompozit, tipografi", s: "Dünya sinemasının ikonik filmlerine kendi portrelerimle yeniden bakış. Kompozisyon, renk ve tipografi bir arada.", d: "Dünya sinemasının akılda kalan filmlerine yeniden bakış. Her afiş, kendi çektiğim portrelerle ve filmin görsel diline sadık kalarak baştan kuruldu; kompozisyon, renk ve tipografi tek bir bütün olarak ele alındı.", p: [26,27,28,29,30,31,32,33,34,35,36] },
+    { id: "yuzler", t: "Yüzler", c: "Fotoğraf", g: "Fotoğraf", y: 2025, r: "Fotoğraf, portre", s: "Çarşıda, kahvede, direksiyon başında; yılların izini taşıyan yüzlerin portreleri.", d: "Çarşıda, kahvede, direksiyon başında; yılların izini taşıyan yüzlerin portreleri. Doğal ışık ve yakın kadrajla, her yüzün hikâyesini sade bir dille anlatmayı hedefledim.", p: [11,20,14,24] },
+    { id: "sessiz-durus", t: "Sessiz Duruş", c: "Fotoğraf", g: "Fotoğraf", y: 2025, r: "Fotoğraf", s: "Bir bankta, bir köprüde, bir ağacın altında. Kalabalığın dışında kalan sessiz anlar ve boşluk.", d: "Bir bankta, bir köprüde, bir ağacın altında. Kalabalığın dışında kalan sessiz anların ve boşluğun fotoğrafları.", p: [18,22,5,8,42] },
+    { id: "sinema-turk", t: "Sinema Afişleri: Türk Sineması", c: "Afiş tasarımı", g: "Grafik", y: 2025, r: "Fotoğraf, kompozit, tipografi", s: "Yeşilçam afişlerini arkadaşlarımla çektiğim karelerle yeniden kurdum. Dönem tipografisi, bugünün yüzleriyle.", d: "Yeşilçam ve yakın dönem Türk sinemasının afişlerini, arkadaşlarımla çektiğim karelerle yeniden kurdum. Dönemin tipografisi ve renk paleti, bugünün portreleriyle buluşuyor.", p: [37,38,39,40,41] },
+    { id: "afis-serisi", t: "Afiş Serisi", c: "Afiş tasarımı", g: "Grafik", y: 2026, r: "Afiş, kompozit, tipografi", s: "Korku, dram ve spor temalı bağımsız afişler. Her biri tek bir güçlü görsel fikir etrafında kuruldu.", d: "Korku, dram ve spor temalı bağımsız afiş çalışmaları: Odyssey, Incendies, Martyrs, Obsession, Nosferatu, The Sadness ve bir dünya kupası finali. Her biri tek bir güçlü görsel fikir etrafında kuruldu.", p: [48,45,46,47,49,50,44] },
+    { id: "isikla-yazi", t: "Işıkla Yazı", c: "Işıkla boyama", g: "Grafik", y: 2024, r: "Işıkla boyama, tipografi", s: "Uzun pozlamada ışıkla çizilen harfler. Tipografi kâğıttan çıkıp gece sokağına taşınıyor.", d: "Uzun pozlamada ışıkla çizilen harfler ve çizgiler. Duvar yazısı ile gece sokağı bir araya geliyor; tipografi kâğıttan çıkıp mekâna taşınıyor.", p: [1,9] },
+    { id: "portre", t: "Portre", c: "Fotoğraf", g: "Fotoğraf", y: 2024, r: "Fotoğraf, portre", s: "Doğal ışıkta çekilmiş iki portre. Sade arka plan, yumuşak ışık ve doğal duruş.", d: "Doğal ışıkta çekilmiş iki portre. Sade bir arka plan, yumuşak ışık ve modelin doğal duruşu.", p: [3,6] },
+    { id: "yol-ve-pazar", t: "Yol ve Pazar", c: "Fotoğraf", g: "Fotoğraf", y: 2024, r: "Fotoğraf, renk", s: "Yolda ve çarşıda, renk ağırlıklı kareler. Gündelik sahnelerin içinde canlı tonlar ve hareket.", d: "Yolda ve çarşıda, renk ağırlıklı kareler. Gündelik sahnelerin içindeki canlı tonlar ve hareket.", p: [2,16,7] },
+    { id: "ayrintilar", t: "Ayrıntılar", c: "Fotoğraf", g: "Fotoğraf", y: 2023, r: "Fotoğraf, detay", s: "Bir kedi, bir izmarit, bir sütun, bir yansıma. Gözden kaçan ayrıntıları kadraja taşıyan bir seri.", d: "Küçük şeylerin fotoğrafları: bir kedi, bir izmarit, bir sütun, bir yansıma. Gözden kaçan ayrıntıları kadraja taşıyan bir seri.", p: [4,10,15,19,25,43] }
   ];
   const ratios = ['4/5', '3/2', '1/1', '4/5', '16/10', '3/4'];
   const dims = { '4/5': [800, 1000], '3/2': [1200, 800], '1/1': [900, 900], '16/10': [1280, 800], '3/4': [840, 1120] };
@@ -805,7 +973,7 @@ body{overflow-x:clip}
     const dm = view === 'list' ? [800, 1000] : [600, 600];
     listEl.innerHTML = items.map((w, i) => {
       const idx = works.indexOf(w);
-      return `<li class="st${i % 4}"><button type="button" class="card" data-id="${w.id}" data-idx="${idx}" data-cursor="Aç" style="--i:${i}"><span class="c-img" style="aspect-ratio:${Math.min(1.25, Math.max(.66, pic(w.p[0])[1] / pic(w.p[0])[2])).toFixed(3)}"><img src="${pic(w.p[0])[0]}" alt="${w.t}, kapak fotoğrafı" width="${pic(w.p[0])[1]}" height="${pic(w.p[0])[2]}" loading="lazy" decoding="async"></span><span class="c-ov"><b>${w.t}</b><span>${w.c}</span></span><span class="c-cap"><span>${w.t}</span><span>${w.y}</span></span></button></li>`;
+      return `<li class="st${i % 4}"><button type="button" class="card" data-id="${w.id}" data-idx="${idx}" data-cursor="Aç" style="--i:${i}"><span class="c-img" style="aspect-ratio:${Math.min(1.25, Math.max(.66, pic(w.p[0])[1] / pic(w.p[0])[2])).toFixed(3)}"><img src="${pic(w.p[0])[0]}" alt="${w.t}, kapak fotoğrafı" width="${pic(w.p[0])[1]}" height="${pic(w.p[0])[2]}" loading="lazy" decoding="async"></span><span class="c-ov"><b>${w.t}</b><span>${w.c}</span></span><span class="c-cap"><span>${w.t}</span><span>${w.y}</span></span><span class="c-desc">${w.s || ''}</span></button></li>`;
     }).join('');
   }
   function syncView() {
@@ -823,6 +991,7 @@ body{overflow-x:clip}
   $$('[data-filter]').forEach(b => b.addEventListener('click', () => {
     if (filter === b.dataset.filter) return;
     $$('[data-filter]').forEach(x => x.setAttribute('aria-pressed', x === b ? 'true' : 'false'));
+    $('#f-desc').textContent = ({ all: 'Tüm seçili işler: grafik tasarım ve fotoğraf çalışmaları.', 'Grafik': 'Grafik: afiş, tipografi ve kompozit tasarım çalışmaları.', 'Fotoğraf': 'Fotoğraf: sokak, portre ve konser fotoğrafı serileri.' })[b.dataset.filter] || '';
     if (reduce) { filter = b.dataset.filter; render(); return; }
     listWrap.classList.add('sw');
     setTimeout(() => { filter = b.dataset.filter; render(); requestAnimationFrame(() => listWrap.classList.remove('sw')); }, 230);
@@ -885,7 +1054,6 @@ body{overflow-x:clip}
   function onScroll() {
     scrubUpdate();
     const yy = scrollY;
-    if (yy > 220 && yy > lastBarY + 6) barEl.classList.add('away'); else if (yy < lastBarY - 6 || yy < 120) barEl.classList.remove('away');
     lastBarY = yy;
     const r = band.getBoundingClientRect(), vh = innerHeight;
     if (r.bottom > 0 && r.top < vh && !reduce) {
@@ -908,7 +1076,7 @@ body{overflow-x:clip}
     r.addEventListener('animationend', () => r.remove()); document.body.appendChild(r);
   });
   addEventListener('pointerup', () => { down = false; });
-  const mags = trailOn ? $$('.bar>a,.bar-c button,#open-menu,#theme,.send,.copy,.seg button,.soc a').map(el => ({ el, x: 0, y: 0, cx: 0, cy: 0, on: false })) : [];
+  const mags = trailOn ? $$('.brand,.bar-c a,#open-menu,#theme,.send,.copy,.seg button,.soc a').map(el => ({ el, x: 0, y: 0, cx: 0, cy: 0, on: false })) : [];
   let magAt = 0;
   function magStep() {
     const now = performance.now();
@@ -983,7 +1151,7 @@ body{overflow-x:clip}
     const mk = cls => `<span class="l ${cls}" aria-hidden="true">${[...t].map((ch, n) => `<span class="c" style="--n:${n}">${esc(ch)}</span>`).join('')}</span>`;
     el.innerHTML = `<span class="rl"><span class="sr">${t.replace(/&/g, '&amp;').replace(/</g, '&lt;')}</span>${mk('l1')}${mk('l2')}</span>`;
   }
-  if (!reduce) $$('.bar>a,.bar-c button,#open-menu,.soc a,.bot a,.minner nav button,#d-close,#d-prev,#d-next,#close-menu,.send').forEach(roll);
+  if (!reduce) $$('.brand span,.bar-c a,#open-menu,.soc a,.bot a,.minner nav button,#d-close,#d-prev,#d-next,#close-menu,.send').forEach(roll);
 
   /* ---------- gezinme ---------- */
   const menu = $('#menu'), main = $('#main'), bar = $('#bar');
@@ -1141,12 +1309,140 @@ body{overflow-x:clip}
       const dir = e.key === 'ArrowRight' ? 1 : -1;
       if (e.shiftKey) fill(cur_i + dir); else galleryStep(dir);
     }
-    if (e.key === 'Escape') { if (detail.classList.contains('open')) closeDetail(); else if (menu.classList.contains('open')) closeMenu(); }
+    if (e.key === 'Escape') { if (postOpen) closePost(); else if (detail.classList.contains('open')) closeDetail(); else if (menu.classList.contains('open')) closeMenu(); }
   });
   /* adres çubuğundaki #proje-adi ile doğrudan açılış */
   const h0 = (location.hash || '').slice(1);
   const hi = works.findIndex(w => w.id === h0);
   if (hi > -1) setTimeout(() => { fill(hi); detail.classList.add('open'); lock(true); }, reduce ? 0 : 4500);
+
+
+  /* ---------- yazılar: liste ve yazıya özel sayfa ---------- */
+  const POSTS = [{"slug": "kadrajin-sessizligi", "title": "Kadrajın Sessizliği", "excerpt": "Siyah beyaz, gündelik hayat ve sahne ışığı arasında dolaşan fotoğraflarımın ardındaki bakış.", "date": "3 Kasım 2026", "cat": "Fotoğraf", "cover": 54, "body": [{"p": "Çoğu fotoğrafın başında, çekimden çok önce, bakmak vardır. Bir köşede durup ışığın nasıl hareket ettiğini, insanların kadrajın içinden nasıl geçtiğini izlemek. Bu sitedeki işlere baktığınızda çoğunun aynı sabırdan çıktığını görürsünüz: sokakta bir bekleyiş, bir yüzün yarım saniyelik ifadesi, sahnede kalan bir ışık huzmesi. Bu yazıda fotoğraflarıma nasıl baktığımı, neyi neden kadraja aldığımı ve serilerin ardındaki düşünceyi anlatmak istiyorum. Fotoğraf benim için bir kanıttan çok bir bakış biçimi; bu yüzden seriler, gördüklerimden çok nasıl gördüğümü anlatıyor."}, {"h": "Rengi çıkarınca geriye ne kalır?"}, {"p": "Fotoğraflarımın büyük bölümü siyah beyaz. Bunun nedeni renge mesafeli olmam değil; renk çoğu zaman dikkatin ilk gittiği yerdir. Kırmızı bir tabela, sarı bir taksi, turuncu bir yelek kadrajı kendi başına ele geçirir. Rengi çıkardığımda geriye ışık, doku, jest ve boşluk kalır. Bir yüzün çizgileri, bir vitrinin yansıması, kalabalığın içinde havaya kalkan tek bir el daha görünür olur."}, {"p": "Kent Notları bu yaklaşımın en açık örneği. Vitrin önünde bekleyen bir aile, durakta bavullar, pazar kalabalığı… Bu anların hiçbiri tek başına olağanüstü değil. Ama siyah beyazın sadeliği onlara ağırlık kazandırıyor ve bakan kişiyi sahnede ne olduğundan çok, sahnenin nasıl hissettirdiğine yöneltiyor. Bu seride kadrajı zorla kurmak yerine, kadrajın kendiliğinden oluşmasını beklemeyi seviyorum."}, {"fig": 12, "cap": "Kent Notları, 2025"}, {"q": "Rengi çıkardığımda geriye ışık, doku, jest ve boşluk kalır."}, {"h": "Yüzler ve sessiz anlar"}, {"p": "Portre çalışmalarımda en çok önem verdiğim şey, karşımdaki kişinin rahat etmesi. Çarşıda, kahvede, direksiyon başında çektiğim Yüzler serisinde doğal ışığı ve yakın kadrajı seçtim. Yapay bir ışık ya da kurulmuş bir poz olmadan, yılların izini taşıyan bir yüzün kendi hikâyesini anlatmasına izin vermek istedim. Benim işim bu hikâyeyi bozmadan, doğru anda kaydetmek."}, {"p": "Portrede göz hizası, mesafe ve ışığın yönü bence en az yüz ifadesi kadar belirleyici. Kamerayı fazla yukarıdan ya da aşağıdan tutmamaya, kişiyle aynı hizada durmaya çalışıyorum. Bu küçük tercih, fotoğrafa bakan kişiye karşısındakiyle baş başa kalmış gibi bir yakınlık veriyor."}, {"fig": 11, "cap": "Yüzler, 2025"}, {"p": "Sessiz Duruş ise kalabalığın dışında kalanlara bakıyor: bir bankta oturan, bir köprüde duran, bir ağacın altında bekleyen. Bu karelerde boşluk da en az figür kadar önemli. Çevresindeki geniş alan, kişinin yalnızlığını ya da dinginliğini kadraja taşıyor; ben de çoğu zaman o boşluğu kırpmamayı tercih ediyorum."}, {"h": "Renge döndüğüm yerler"}, {"p": "Siyah beyaz bir kural değil, bir tercih; bu yüzden renge de kapalı değilim. Yol ve Pazar serisinde, yolda ve çarşıda karşıma çıkan renk ağırlıklı karelere yer verdim. Burada renk dikkat dağıtmıyor, tersine sahnenin kendisi oluyor: gündelik hayatın içindeki canlı tonlar ve hareket. Siyah beyazda ışığı ve dokuyu aradığım yerde, renkte ritmi ve enerjiyi arıyorum. İki yaklaşım birbirini tamamlıyor ve beni aynı soruya geri getiriyor: Bu sahne beni neden durdurdu?"}, {"h": "Sahne ışığında: konser kareleri"}, {"p": "Üzerinde çalıştığım en yeni seri, Oğuzhan Koç konserinde çektiğim fotoğraflar. Sahne fotoğrafı, yukarıda anlattığım sabırlı bakışın neredeyse tersini ister: ışık saniyeler içinde değişir, hareket durmaz, karanlık ile parlak spot yan yana durur. Böyle bir ortamda kadrajı çok önceden kurmak mümkün değil; bunun yerine ışığın nereye düşeceğini kestirmeye ve o ana hazır olmaya çalışıyorum. Kalabalığın hemen yanında durmak sahnenin enerjisini içeriden hissetmek demek; ama aynı zamanda mesafeyi, kadrajı ve soğukkanlılığı korumak da demek."}, {"fig": 53, "cap": "Konser, 2026"}, {"p": "Serideki karelerin hepsi aynı mesafeden bakmıyor. Bazıları sahneyi bütün olarak veriyor: duman, ışık huzmeleri, müzisyenler ve önde sanatçı. Bazıları yakına gidiyor; trompet ve klarnet çalan iki müzisyen, ışığın yarısını alan yüzler. Bir karede çevrenin akmasına izin verip sanatçıyı net bıraktım; hareketi dondurmak yerine yaşatmayı denedim. Sahnenin karşısındaki kalabalık da hikâyenin parçası. Işıkların altında başını kaldırmış, elini havaya açmış insanlar, konserin enerjisini sahneden en az sanatçı kadar taşıyor."}, {"p": "Düşük ışıkta çalışmak, parlak noktaları ve gölgeyi birlikte yönetmeyi gerektiriyor. Siyah beyaz burada da işime yarıyor: karanlıktan çıkan yüzler ve spotun aydınlattığı alanlar, renk karmaşasından arınıp sade bir kontrasta dönüşüyor."}, {"fig": 55, "cap": "Konser, 2026"}, {"p": "Çekimlerin ardından konser için bir afiş de tasarladım. Fotoğrafları üst üste bindirdim, filme benzeyen bir tane ve çizik dokusu ekledim, etkinlik bilgisini sade bir tipografiyle köşeye yerleştirdim. Amaç, sahnenin gürültüsünü ve kalabalığın enerjisini tek bir yüzeyde toplamaktı. Fotoğraf ile grafik tasarım burada birbirinin devamı oldu."}, {"fig": 56, "cap": "Konser afişi, 2026"}, {"h": "Işıkla yazmak, ayrıntıya yaklaşmak"}, {"p": "Fotoğrafın her zaman kameranın önündeki dünyayla ilgili olması gerekmiyor. Işıkla Yazı serisinde uzun pozlamayla harfler ve çizgiler çizdim. Duvar yazısı ile gece sokağı bir araya geldiğinde tipografi kâğıttan çıkıp mekâna taşınıyor. Ayrıntılar ise bunun tam tersi: bir kedi, bir izmarit, bir sütun, bir yansıma. Gözden kaçan küçük şeyler, kadraja alındıklarında yeni bir anlam kazanıyor."}, {"fig": 1, "cap": "Işıkla Yazı, 2024"}, {"h": "Seçmek ve elemek"}, {"p": "Bir seri tek bir iyi karenin etrafında kurulmaz; birbirini taşıyan karelerin toplamıdır. Çekimden sonra en çok zamanı seçerken harcıyorum. Aynı sahnenin birçok varyasyonundan yalnızca birini bırakmak, bir kareyi ne kadar sevdiğimden bağımsız olarak, seriye ne kattığına bakmayı gerektiriyor. Sıralama da en az seçim kadar önemli: geniş bir kareden sonra yakın bir kare, sakin bir kareden sonra hareketli bir kare. Bu sitedeki galerileri sürüklerken karşılaştığınız ritim, bilinçli olarak kurduğum bir ritim."}, {"p": "İnsanların olduğu karelerde mesafe ve saygı da kadrajın parçası. Çarşıda, kahvede, sahnede ya da kalabalığın içinde, karşımdaki kişinin varlığını rahatsız etmeden yaklaşmayı önemsiyorum. İyi bir fotoğraf, çoğu zaman o güvenin bozulmadığı bir fotoğraf."}, {"h": "Bir tasarımcının gözüyle"}, {"p": "Grafik tasarımcı olmam, fotoğrafa bakışımı doğrudan etkiliyor. Kompozisyonu, boşluğu, ritmi ve hiyerarşiyi bir afişte nasıl kurarsam kadrajda da aynı sorularla başlıyorum: Neyi göstereceğim, neyi dışarıda bırakacağım, gözün önce nereye gitmesini istiyorum? Sitemin ilkesi de buradan çıktı: önce çıkar, sonra ekle. Geriye kalan ne varsa iştir."}, {"p": "Sinema afişlerinde ise fotoğraf hammadde oluyor. Kendi çektiğim portrelerle filmlerin akılda kalan atmosferini yeniden kuruyorum; tasarım, o kareleri bir anlatıya çeviren araç."}, {"p": "İki disiplin arasında geçiş yapmak, ikisinde de daha dikkatli olmayı öğretiyor. Fotoğraf çekerken bir afişin nerede nefes alacağını, afiş tasarlarken bir fotoğrafın neyi taşıyabileceğini düşünüyorum."}, {"h": "Bakmaya devam etmek"}, {"p": "Bu seriler tamamlanmış bir hikâyeden çok, süren bir bakışın izleri. Her yeni çekimde aynı soruya dönüyorum: Bu karede gerçekten ne var, ve ne fazla? Bazen cevap bir yüz, bazen bir ışık huzmesi, bazen de hiçbir şeyin olmadığı geniş bir boşluk oluyor. Çünkü iyi bir kare çoğu zaman acelenin değil, dikkatin ürünüdür."}, {"p": "Bir fotoğrafın başarısını anlık beğenilerle ölçmüyorum; aradan zaman geçtikten sonra da bakmak istediğim kare iyi karedir. Önümüzdeki dönemde bu serileri genişletmeyi, yeni yüzler, yeni sahneler ve yeni ışıklar eklemeyi planlıyorum."}, {"p": "Fotoğraflarımı Seçili işler bölümünden inceleyebilirsiniz. Bir proje, bir yazı ya da bir iş birliği üzerine konuşmak isterseniz iletişim bölümünden bana yazabilirsiniz. Bakmaya ve göstermeye devam edeceğim; bu sayfayı da yeni serilerle birlikte güncelleyeceğim."}]}];
+  const escH = t => String(t).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  const postEl = $('#post'), postsEl = $('#posts'), poBody = $('#po-body'), poProg = $('#po-prog');
+  const readMin = p => Math.max(1, Math.round(p.body.reduce((n, b) => n + (b.p || b.h || b.q || '').split(/\s+/).length, 0) / 200));
+  postsEl.innerHTML = POSTS.map((p, i) => {
+    const [fn, w, h] = pic(p.cover);
+    return `<li><button type="button" class="p-row" data-post="${escH(p.slug)}" data-cursor="Oku" aria-label="${escH(p.title)} yazısını oku"><span class="mono pr-n">${pad(i + 1)}</span><span><span class="pr-t">${escH(p.title)}</span><span class="mono pr-m">${escH(p.date)} · ${escH(p.cat)} · ${readMin(p)} dk okuma</span></span><span class="pr-x">${escH(p.excerpt)}</span><span class="pr-i"><img src="${fn}" alt="" width="${w}" height="${h}" loading="lazy" decoding="async"></span></button></li>`;
+  }).join('');
+  function renderPost(p) {
+    $('#po-meta').textContent = `${p.date} · ${p.cat} · ${readMin(p)} dk okuma`;
+    $('#po-title').textContent = p.title;
+    $('#po-lead').textContent = p.excerpt;
+    $('#po-count').textContent = 'Yazı ' + pad(POSTS.indexOf(p) + 1);
+    const [cf, cw, ch] = pic(p.cover);
+    $('#po-cover').innerHTML = `<img src="${cf}" alt="${escH(p.title)}, kapak fotoğrafı" width="${cw}" height="${ch}" decoding="async">`;
+    poBody.textContent = '';
+    p.body.forEach(b => {
+      let el;
+      if (b.h) { el = document.createElement('h2'); el.textContent = b.h; }
+      else if (b.q) { el = document.createElement('blockquote'); el.textContent = b.q; }
+      else if (b.fig) {
+        const [fn, w, h] = pic(b.fig);
+        el = document.createElement('figure');
+        const im = new Image(); im.src = fn; im.width = w; im.height = h; im.loading = 'lazy'; im.decoding = 'async'; im.alt = b.cap || '';
+        const fc = document.createElement('figcaption'); fc.className = 'mono'; fc.textContent = b.cap || '';
+        el.append(im, fc);
+      } else { el = document.createElement('p'); el.textContent = b.p || ''; }
+      poBody.append(el);
+    });
+  }
+  let postOpen = false, postPushed = false;
+  const baseTitle = document.title;
+  function openPost(slug, fromHash) {
+    const p = POSTS.find(x => x.slug === slug);
+    if (!p || postOpen || wiping) return;
+    postOpen = true;
+    lastFocus = document.activeElement;
+    wipe(() => {
+      renderPost(p);
+      try { curL.classList.remove('on'); cur.classList.remove('hide', 'big'); } catch (_) {}
+      postEl.classList.add('open'); postEl.scrollTop = 0; lock(true);
+      document.title = p.title + ' — Samet Demirkıran';
+      if (!fromHash) { try { history.pushState({ post: slug }, '', '#yazi-' + slug); postPushed = true; } catch (_) {} }
+      updPostProg();
+      setTimeout(() => $('#po-close').focus({ preventScroll: true }), 60);
+    });
+  }
+  function closePost(fromPop) {
+    if (!postOpen || wiping) return;
+    postOpen = false;
+    wipe(() => {
+      postEl.classList.remove('open'); lock(false);
+      document.title = baseTitle;
+      lastFocus?.focus?.({ preventScroll: true });
+    });
+    if (!fromPop) {
+      if (postPushed) { postPushed = false; try { history.back(); } catch (_) {} }
+      else if ((location.hash || '').startsWith('#yazi-')) setHash('');
+    }
+  }
+  function updPostProg() {
+    const max = postEl.scrollHeight - postEl.clientHeight;
+    poProg.style.transform = `scaleX(${max > 0 ? Math.min(1, postEl.scrollTop / max) : 0})`;
+  }
+  postEl.addEventListener('scroll', updPostProg, { passive: true });
+  postsEl.addEventListener('click', e => { const b = e.target.closest('[data-post]'); if (b) openPost(b.dataset.post); });
+  $('#po-close').addEventListener('click', () => closePost());
+  $('#po-back').addEventListener('click', () => closePost());
+  $('#po-works').addEventListener('click', () => { closePost(); setTimeout(() => go('works'), reduce ? 50 : 1800); });
+  $('#po-copy').addEventListener('click', async e => {
+    const b = e.currentTarget, t0 = b.textContent;
+    try { await navigator.clipboard.writeText(location.href); b.textContent = 'Kopyalandı ✓'; } catch (_) { b.textContent = 'Kopyalanamadı'; }
+    setTimeout(() => { b.textContent = t0; }, 1800);
+  });
+  addEventListener('popstate', () => {
+    const h = (location.hash || '').slice(1);
+    if (postOpen && !h.startsWith('yazi-')) { postPushed = false; closePost(true); }
+    else if (!postOpen && h.startsWith('yazi-')) openPost(h.slice(5), true);
+  });
+  { const hp = (location.hash || '').slice(1); if (hp.startsWith('yazi-') && POSTS.some(x => x.slug === hp.slice(5))) setTimeout(() => openPost(hp.slice(5), true), reduce ? 0 : 4600); }
+
+
+  /* ---------- arşiv, görüntülenme sayacı, aktif menü ---------- */
+  const VKEY = 'sd-views';
+  const getV = () => { try { return JSON.parse(localStorage.getItem(VKEY)) || {}; } catch (_) { return {}; } };
+  const cap1 = t => t.charAt(0).toUpperCase() + t.slice(1);
+  const AR = [
+    ...POSTS.map(p => ({ k: 'p:' + p.slug, cat: 'Yazı', t: p.title, y: p.date, s: p.excerpt, img: pic(p.cover), tags: ['Siyah beyaz', 'Sahne', 'Portre'], open: () => openPost(p.slug) })),
+    ...works.map((w, i) => ({ k: 'w:' + w.id, cat: w.g, t: w.t, y: String(w.y), s: w.s || '', img: pic(w.p[0]), tags: [...new Set(w.r.split(',').map(x => cap1(x.trim())).filter(x => x && x !== 'Fotoğraf' && x !== 'Grafik'))], open: () => openDetail(i) }))
+  ];
+  let arCat = 'all', arTag = '';
+  const arCatsEl = $('#ar-cats'), arTagsEl = $('#ar-tags'), arListEl = $('#ar-list'), arCount = $('#ar-count');
+  function renderArchive(focusSel) {
+    const cats = ['all', 'Grafik', 'Fotoğraf', 'Yazı'];
+    arCatsEl.innerHTML = cats.map(c => `<button type="button" data-ac="${c}" aria-pressed="${arCat === c}">${c === 'all' ? 'Tümü' : c}<span class="n">${AR.filter(a => c === 'all' || a.cat === c).length}</span></button>`).join('');
+    const pool = AR.filter(a => arCat === 'all' || a.cat === arCat);
+    const tags = [...new Set(pool.flatMap(a => a.tags))].sort((a, b) => a.localeCompare(b, 'tr'));
+    if (arTag && !tags.includes(arTag)) arTag = '';
+    arTagsEl.innerHTML = tags.map(t => `<button type="button" data-at="${escH(t)}" aria-pressed="${arTag === t}">#${escH(t)}</button>`).join('');
+    const items = pool.filter(a => !arTag || a.tags.includes(arTag));
+    const v = getV();
+    arListEl.innerHTML = items.map(a => `<li><button type="button" class="a-card" data-i="${AR.indexOf(a)}"><span class="a-img"><img src="${a.img[0]}" alt="${escH(a.t)}, kapak görseli" width="${a.img[1]}" height="${a.img[2]}" loading="lazy" decoding="async"></span><span class="a-meta"><span>${escH(a.cat)}</span><span>${escH(a.y)}</span><span>${v[a.k] || 0} görüntüleme</span></span><span class="a-t">${escH(a.t)}</span><span class="a-x">${escH(a.s)}</span></button></li>`).join('');
+    arCount.textContent = items.length + ' kayıt' + (arTag ? ' · #' + arTag : '');
+    if (focusSel) { const f = $(focusSel); if (f) f.focus({ preventScroll: true }); }
+  }
+  arCatsEl.addEventListener('click', e => { const b = e.target.closest('[data-ac]'); if (!b) return; arCat = b.dataset.ac; renderArchive('[data-ac="' + arCat + '"]'); });
+  arTagsEl.addEventListener('click', e => { const b = e.target.closest('[data-at]'); if (!b) return; const t = b.dataset.at; arTag = arTag === t ? '' : t; renderArchive(arTag ? '[data-at="' + CSS.escape(arTag) + '"]' : ''); });
+  arListEl.addEventListener('click', e => { const b = e.target.closest('[data-i]'); if (b) AR[+b.dataset.i].open(); });
+  function bump(k) { try { const v = getV(); v[k] = (v[k] || 0) + 1; localStorage.setItem(VKEY, JSON.stringify(v)); } catch (_) {} renderArchive(); }
+  { const _od = openDetail, _op = openPost;
+    openDetail = function (i) { if (works[i]) bump('w:' + works[i].id); return _od.apply(this, arguments); };
+    openPost = function (slug, fromHash) { bump('p:' + slug); return _op.apply(this, arguments); }; }
+  renderArchive();
+
+  const spyOrder = ['top', 'works', 'about', 'journal', 'archive', 'contact'];
+  const spyEls = spyOrder.map(id => document.getElementById(id));
+  const spyLinks = $$('.bar-c [data-sec]');
+  let spyRaf = 0;
+  function spy() {
+    spyRaf = 0; let c = 'top'; const line = innerHeight * .38;
+    spyEls.forEach((el, i) => { if (el && el.getBoundingClientRect().top <= line) c = spyOrder[i]; });
+    spyLinks.forEach(a => { if (a.dataset.sec === c) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current'); });
+  }
+  addEventListener('scroll', () => { if (!spyRaf) spyRaf = requestAnimationFrame(spy); }, { passive: true });
+  addEventListener('resize', spy); spy();
 
   /* ---------- hakkımda görseli ---------- */
 
@@ -1164,15 +1460,27 @@ body{overflow-x:clip}
     const sel = () => { const r = document.createRange(); r.selectNodeContents($('#mail')); const s = getSelection(); s.removeAllRanges(); s.addRange(r); done('Seçildi'); };
     try { navigator.clipboard.writeText(txt).then(() => done('Kopyalandı'), sel); } catch (_) { sel(); }
   });
+  const FLD = { name: $('#f-name'), mail: $('#f-mail'), subj: $('#f-sub'), msg: $('#f-msg') };
+  const setErr = (k, t) => { const f = FLD[k], box = f.closest('.fld'); box.classList.toggle('bad', !!t); f.setAttribute('aria-invalid', t ? 'true' : 'false'); box.querySelector('.err').textContent = t || ''; };
+  Object.keys(FLD).forEach(k => FLD[k].addEventListener('input', () => setErr(k, '')));
   $('#form').addEventListener('submit', e => {
     e.preventDefault();
-    const msg = $('#fmsg'), n = $('#f-name'), m = $('#f-mail');
-    if (!n.value.trim()) { msg.textContent = 'Lütfen adını yaz.'; n.focus(); return; }
-    if (!/^\S+@\S+\.\S+$/.test(m.value.trim())) { msg.textContent = 'Geçerli bir e-posta adresi yaz.'; m.focus(); return; }
+    const msg = $('#fmsg'); msg.className = '';
+    const v = { name: FLD.name.value.trim(), mail: FLD.mail.value.trim(), subj: FLD.subj.value.trim(), msg: FLD.msg.value.trim() };
+    const errs = {
+      name: v.name ? '' : 'Lütfen adını ve soyadını yaz.',
+      mail: /^\S+@\S+\.\S+$/.test(v.mail) ? '' : 'Geçerli bir e-posta adresi yaz.',
+      subj: v.subj ? '' : 'Lütfen bir konu yaz.',
+      msg: v.msg.length >= 10 ? '' : 'Mesajın en az 10 karakter olmalı.'
+    };
+    let first = null;
+    Object.keys(errs).forEach(k => { setErr(k, errs[k]); if (errs[k] && !first) first = FLD[k]; });
+    if (first) { msg.className = 'bad'; msg.textContent = 'Gönderilemedi. Lütfen işaretli alanları düzelt.'; first.focus(); return; }
     const to = ($('#mail').textContent || '').trim();
-    const subj = encodeURIComponent('Portfolyo: ' + n.value.trim() + ($('#f-co').value.trim() ? ' — ' + $('#f-co').value.trim() : ''));
-    const body = encodeURIComponent(`Ad: ${n.value.trim()}\nE-posta: ${m.value.trim()}\nÇalıştığı yer: ${$('#f-co').value.trim() || '-'}\n\n${$('#f-msg').value.trim()}`);
-    msg.textContent = 'Mail uygulaman açılıyor. Açılmazsa ' + to + ' adresine yazabilirsin.';
+    const subj = encodeURIComponent('Portfolyo: ' + v.subj);
+    const body = encodeURIComponent(`Ad soyad: ${v.name}\nE-posta: ${v.mail}\n\n${v.msg}`);
+    msg.className = 'ok';
+    msg.textContent = 'Teşekkürler ' + v.name.split(' ')[0] + '! Mail uygulaman açılıyor; göndere bastığında mesajın bana ulaşır. Açılmazsa ' + to + ' adresine yazabilirsin.';
     location.href = `mailto:${to}?subject=${subj}&body=${body}`;
   });
 
@@ -1210,3 +1518,5 @@ body{overflow-x:clip}
   ctitle.addEventListener('click', e => burst(e, 36));
 })();
 </script>
+
+</body></html>
